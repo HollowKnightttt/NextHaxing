@@ -14,7 +14,7 @@ import kotlin.random.Random
 class ModuleSpammer : CheatModule("Spammer", CheatCategory.MISC) {
 
 	private var modeValue by choiceValue("Mode", arrayOf(Spam(), KillSay()), "Spam")
-    private var messageValue by stringValue("Message", "[!] I'm using ProtoHax t<dot>me/protohax")
+    private var messageValue by stringValue("Message", "[!] NEXTHAXING BY RANDOMMIZER'S EXPLOITER HUB")
 	private var randomSuffix by boolValue("RandomSuffix", true)
 
 	private fun sendMessage(placeholders: Map<String, String>) {
